@@ -33,6 +33,8 @@ As seen in the pic above, I got a very good correlation between average neighbor
 
 The regression equation on the chart is used in analyze.py to predict the kappa from a given matrix.
 
+For a matrix generated with kappa 0.03, the analyze script returned 0.0296 as the best guess !
+
 ### Considerations
 
 * Higher the number of particles in the matrix, greater should be the accuracy of prediction. However, my tests don't show a dependence on particle number and ANP. Too few particles will lose accuracy as most particles haven't had a chance to see their partners.
