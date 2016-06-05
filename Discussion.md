@@ -61,7 +61,7 @@ I ran 6 simulations with kappa values of 0.2, 0.05, 0.03, 0.01, 0.005 and 0.003
 
    ![](https://github.com/bhattacharyya/DLA/blob/master/kappapredict.png)
 
-As seen in the pic above, I got a very good correlation between average neighbors per particle and log of kappa (base 10)
+As seen in the pic above, I got a very good coefficient of determination between average neighbors per particle and log of kappa (base 10)
 
 The regression equation on the chart is used in analyze.py to predict the kappa from a given matrix.
 
