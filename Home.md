@@ -8,4 +8,11 @@ Two particles are said to be in contact if they are one cell apart. Assuming a s
 
 ### Stickiness
 
-For perfect stickiness, two particles stick to each other as soon they contact. However, we can use a "stickiness factor" kappa (
+For perfect stickiness, two particles stick to each other as soon they contact. However, we can use a "stickiness factor" kappa which is the probability with which a particle stays stuck to the other particle it contacts. So kappa can take any value between 0 and 1. 
+
+### Usage
+
+Download all the source code files in a single folder. 
+
+In order to run the simulation, just do    
+```python run_simulation.py```
