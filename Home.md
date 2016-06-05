@@ -15,4 +15,17 @@ For perfect stickiness, two particles stick to each other as soon they contact. 
 Download all the source code files in a single folder. 
 
 In order to run the simulation, just do    
-```python run_simulation.py```
+```python run_simulation.py```    
+The script will ask for
+
+* stickiness coefficient (must be entered in scientific notation, e.g. 9e-2)
+* dimensions of the grid (only one integer as square matrix is assumed)
+* number of particles
+
+
+After every 5% completion of the simulation (based on number of particles not time) an output matrix file "grid.txt" containing the current grid status is generated.
+
+The grid can be visualized by running
+```python status_GUI.py```
+The number of particles in the grid is output on the screen. Then it asks for the grid size.    
+Upon entry it produces a TkInter based graphic on the screen.
