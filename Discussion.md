@@ -1,7 +1,7 @@
 ### Choice of programming language
 I really considered using octave for doing this simulation but my familiarity with python coupled with the fact that I could easily write a GUI to see those (very beautiful) fractal plots made me stick to python.
 
-However I should have made more use of the numpy library and I intend to use it more often in future.
+However I should have made more use of the numpy library and I intend to use it more often in future. The analyze algorithm can seriously use the neighbor search algorithms implemented in scipy.
 
 ### Effect of stickiness factor
 
@@ -43,6 +43,8 @@ The regression equation on the chart is used in analyze.py to predict the kappa 
 
 The simulations become very long as grid size increases. So, can we start with a small grid size and as soon as the "stuck particles" are within a few cells of the edge, we expand the grid. This will make the process way faster.
 
-Would it change the type of fractals / matrices we observe ? Would they differ in some other way. intuition says they won't but we need data !
+Would it change the type of fractals / matrices we observe ? Would they differ in some other way. Intuition says they won't but we need more data !
+
+
 
 
