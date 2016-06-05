@@ -26,6 +26,12 @@ The script will ask for
 After every 5% completion of the simulation (based on number of particles not time) an output matrix file "grid.txt" containing the current grid status is generated.
 
 The grid can be visualized by running
+
 ```python status_GUI.py```
+
 The number of particles in the grid is output on the screen. Then it asks for the grid size.    
 Upon entry it produces a TkInter based graphic on the screen.
+
+Prediction of stickiness factor kappa from a grid produced by this DLA simulator can be done by
+
+```python analyze.py```
