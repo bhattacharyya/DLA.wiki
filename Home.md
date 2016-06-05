@@ -29,8 +29,7 @@ The grid can be visualized by running
 
 ```python status_GUI.py```
 
-The number of particles in the grid is output on the screen. Then it asks for the grid size.    
-Upon entry it produces a TkInter based graphic on the screen.
+The number of particles in the grid is output on the screen. It produces a TkInter based visualization of the simulation on the screen.
 
 Prediction of stickiness factor kappa from a grid produced by this DLA simulator can be done by
 
