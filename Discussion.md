@@ -25,7 +25,9 @@ So, **score = (sum of neighbor count of all particles)/number of particles**
 
 It turns out that using average neighbors per particle as a feature gives reasonably good predictions for the kappa.
 
-I ran 7 simulations with kappa values of 0.2, 0.05, 0.03, 0.01, 0.005, 0.003 and 0.001
+I ran 6 simulations with kappa values of 0.2, 0.05, 0.03, 0.01, 0.005 and 0.003 
+
+       ![kappa vs Avg Neighboring Particles](https://github.com/bhattacharyya/DLA/blob/master/kappapredict.png)
 
 
 
