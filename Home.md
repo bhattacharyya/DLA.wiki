@@ -15,15 +15,19 @@ For perfect stickiness, two particles stick to each other as soon they contact. 
 Download all the source code files in a single folder. 
 
 In order to run the simulation, just do    
-```python run_simulation.py```    
-The script will ask for
+```python run_simul.py -s [size of matrix] -k [stickiness or kappa] -n [number of particles]```
 
-* stickiness coefficient (must be entered in scientific notation, e.g. 9e-2)
-* dimensions of the grid (only one integer as square matrix is assumed)
-* number of particles
+* -s or --size takes the size of the grid as integer
 
+* -k or --kappa takes the value of stickiness or kappa in scientific notation, e.g. 9e-2 (enter 1 as 10e-1)
 
-After every 5% completion of the simulation (based on number of particles not time) an output matrix file "grid.txt" containing the current grid status is generated.
+* -n or --num takes the number of particles to be simulated in integers (1st particle at centre should not be included)
+
+After every 10% completion of the simulation (based on number of particles not time) an output matrix file "grid.txt" containing the current grid status is generated.
+
+If you want to resume simulation from a pre-existing grid.txt file (rename your matrix to grid.txt), run
+
+```python run_simul.py -s [size of matrix] -k [stickiness or kappa] -n [number of particles]```
 
 The grid can be visualized by running
 
